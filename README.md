@@ -15,7 +15,7 @@ Thei project provides a starting point for developing AI agents using python.
 
 ## Project Strcture
 
-- agent.py: Agentimplementation
+- agent.py: Agent implementation
 - main.py: Application entry point
 - Config.py: Configuration
 - requirements.txt: Dependencies
