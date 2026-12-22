@@ -1,6 +1,6 @@
 # Python AI Agent
 
-A simple Python project demonstrating the strcture of an AI agent application.
+A simple Python project demonstrating the structure of an AI agent application, and their impact .
 
 ## Overview
 
