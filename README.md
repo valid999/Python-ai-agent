@@ -6,21 +6,21 @@ A simple Python project demonstrating the structure of an AI agent application, 
 
 Thei project provides a starting point for developing AI agents using python.
 
-## Features
+##  Features
 
 - Modular Python architecture
 - Agent class
 - Task execution
 - Configurable agent name
 
-## Project Strcture
+##  Project Strcture
 
 - agent.py: Agent implementation
 - main.py: Application entry point
 - Config.py: Configuration
 - requirements.txt: Dependencies
 
-## Installation
+##  Installation
 
 Clone the repository:
 
@@ -30,13 +30,13 @@ Navigate to the project directory:
 
 cd python-ai-agent
 
-## Usage
+##  Usage
 
 Run the application:
 
 Python main.py
 
-## Future Development
+##  Future Development
 
 -LLM integration
 
