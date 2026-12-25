@@ -11,6 +11,8 @@ Thei project provides a starting point for developing AI agents using python.
 - Modular Python architecture
   
 - Agent class
+
+  
 - Task execution
 - Configurable agent name
 
