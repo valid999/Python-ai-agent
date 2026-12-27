@@ -12,7 +12,7 @@ Thei project provides a starting point for developing AI agents using python.
 - Agent class
 
   
-- Task execution
+- Task execution.
 - Configurable agent name
 
 ##  Project Strcture
